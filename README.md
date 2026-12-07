@@ -19,8 +19,8 @@ Quadro visual com nós e conexões para organizar projetos, ideias e tarefas. Co
 
 **React · React Flow · Vercel Functions · Neon PostgreSQL**
 
-### NOXYZ Escritório Virtual
-Protótipo em pixel art com salas e agentes personalizáveis para organizar especialidades e preparar prompts com contexto. Ainda não executa tarefas autonomamente nem integra uma API de IA.
+### OfficIA — Escritório Virtual
+Projeto independente: protótipo em pixel art com salas e agentes personalizáveis para organizar especialidades e preparar prompts com contexto. Ainda não executa tarefas autonomamente nem integra uma API de IA.
 
 **JavaScript · Phaser · Armazenamento local**
 
@@ -44,6 +44,6 @@ Conecto problemas do trabalho a interfaces e ferramentas digitais, com apoio de 
 
 - **07/12/2026** — Kerf e Último Refúgio passam a integrar o portfólio, com prints reais dos projetos.
 
-- **06/12/2026** — Meu portfólio chega ao GitHub: Orça 3D, Visual Board e NOXYZ em um só lugar.
+- **06/12/2026** — Meu portfólio chega ao GitHub: Orça 3D, Visual Board e OfficIA em um só lugar.
 
 [Repositório do portfólio](https://github.com/evertonluizz/evertonluizz.github.io) · [Todos os repositórios](https://github.com/evertonluizz?tab=repositories)
