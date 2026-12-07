@@ -24,7 +24,7 @@ Protótipo em pixel art com salas e agentes personalizáveis para organizar espe
 
 **JavaScript · Phaser · Armazenamento local**
 
-### Kerf / Noxyz Laser
+### Kerf
 Sistema interno de custeio e orçamento para corte a laser de chapas e dobra, com desenhos DXF, custos técnicos e geração de orçamento em PDF. Em desenvolvimento.
 
 **React · TypeScript · Vite · localStorage**  
