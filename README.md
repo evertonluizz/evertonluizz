@@ -1,6 +1,6 @@
 # Olá, eu sou Everton Fagundes
 
-### Tecnologia, impressão 3D e ferramentas para simplificar o trabalho
+### Tecnologia, organização e ferramentas para simplificar o trabalho
 
 Minha trajetória reúne suporte técnico, atendimento ao cliente e projetos 3D. Aqui apresento ferramentas digitais que crio para tornar o trabalho mais claro, visual e prático.
 
