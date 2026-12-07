@@ -24,11 +24,25 @@ Protótipo em pixel art com salas e agentes personalizáveis para organizar espe
 
 **JavaScript · Phaser · Armazenamento local**
 
+### Kerf / Noxyz Laser
+Sistema interno de custeio e orçamento para corte a laser de chapas e dobra, com desenhos DXF, custos técnicos e geração de orçamento em PDF. Em desenvolvimento.
+
+**React · TypeScript · Vite · localStorage**  
+[Ver demonstração visual](https://evertonluizz.github.io/#kerf)
+
+### Último Refúgio
+Protótipo de sobrevivência e defesa de um refúgio contra hordas de zumbis, em pixel art, com muralha, torres e gestão de sobreviventes.
+
+**HTML5 Canvas · JavaScript · Web Audio API**  
+[Ver demonstração visual](https://evertonluizz.github.io/#ultimo-refugio)
+
 ## Como construo
 
-Conecto problemas do trabalho a interfaces e ferramentas digitais, com apoio do OpenAI Codex no desenvolvimento. Os códigos dos produtos permanecem privados; seus resumos e tecnologias estão apresentados no portfólio público.
+Conecto problemas do trabalho a interfaces e ferramentas digitais, com apoio de Claude e OpenAI Codex no desenvolvimento, conforme o projeto. Os códigos dos produtos permanecem privados; seus resumos e tecnologias estão apresentados no portfólio público.
 
 ## Publicações e evolução
+
+- **07/12/2026** — Kerf e Último Refúgio passam a integrar o portfólio, com prints reais dos projetos.
 
 - **06/12/2026** — Meu portfólio chega ao GitHub: Orça 3D, Visual Board e NOXYZ em um só lugar.
 
